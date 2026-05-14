@@ -87,7 +87,7 @@ cd /Users/ParmiJano/Desktop/aDNA/week-01/practice
 | `cmd > file` | Overwrite `file` with stdout |
 | `cmd >> file` | Append stdout to `file` |
 
-**Do:** `grep PASS data/sample_reads.txt | wc -l` then save hits to `out/friday_hits.txt` (create `out/` first).
+**Do:** Count variant rows with `PASS` in the filter column: `grep PASS ../data/variants.tsv | wc -l`, then save those lines to `out/friday_pass.txt` (create `out/` with `mkdir -p out` first). (FASTQ read names are different from VCF `FILTER`; this uses a tiny TSV that looks like variant summary output.)
 
 ---
 
