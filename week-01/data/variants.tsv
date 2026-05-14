@@ -1,0 +1,6 @@
+chrom	pos	ref	alt	qual	filter
+chr1	100234	A	G	892	PASS
+chr1	100401	C	T	45	LowQual
+chr2	50102	G	A	2101	PASS
+chr2	88400	T	C	733	PASS
+chr3	12000	-	AG	120	PASS

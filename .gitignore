@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# Week 1 learner scratch (recreate with README commands)
+week-01/practice/monday/
+week-01/practice/tuesday/
+week-01/practice/out/
+week-01/practice/challenge/
+
+*.log
+
+# Future: large genomics data (do not commit)
+*.fastq
+*.fq
+*.bam
+*.bai
+*.cram
+*.fa
+*.fna
+*.fasta
+*.gtf
+*.gff3
+data/raw/
